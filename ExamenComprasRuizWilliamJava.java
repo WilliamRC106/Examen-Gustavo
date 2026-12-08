@@ -26,7 +26,7 @@ public class ExamenComprasRuizWilliamJava {
         double descuento = calcularDescuento(valorCompra);
         double valorFinal = calcularValorFinal(valorCompra,descuento);
         String tipoCompra = clasificarCompra(cantidadProductos);
-        System.out.println("Realziaste la siguiente compra");
+        System.out.println("Realizaste la siguiente compra");
         System.out.println("El precio es: $" + valorCompra);
         System.out.println("Tuviste un descuento de: $" + descuento);
         System.out.println("Deberás pagar: $" + valorFinal);
@@ -66,14 +66,18 @@ public class ExamenComprasRuizWilliamJava {
 
         return descuento;
     }
-    // este es el codigo que me creo pero no tiene sentido que me de error....  PFFFFFFF  
-    // CREO QUE ES LA VERSION DE JAVA; NO TIENE SENTIDO.   
     private static double calcularValorFinal(double valorCompra, double descuento) {
-        throw new UnsupportedOperationException("Not supported yet."); // Generated from nbfs://nbhost/SystemFileSystem/Templates/Classes/Code/GeneratedMethodBody
+        return valorCompra - descuento;
     }
 
     private static String clasificarCompra(int cantidadProductos) {
-        throw new UnsupportedOperationException("Not supported yet."); // Generated from nbfs://nbhost/SystemFileSystem/Templates/Classes/Code/GeneratedMethodBody
+        if (cantidadProductos <= 5) {
+            return "Compra pequeña";
+        }
+        if (cantidadProductos <= 10) {
+            return "Compra mediana";
+        }
+        return "Compra mayor";
     }
 }
 
